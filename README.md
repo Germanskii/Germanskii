@@ -6,7 +6,7 @@ I'm a Software Engineering graduate based in Georgia, looking for a Data Enginee
 
 | Project | What I built | Start here |
 | --- | --- | --- |
-| [F1 Telemetry Decision Support](https://github.com/Germanskii/f1-telemetry-dss) | My bachelor's thesis project. It validates lap telemetry, flags unusual speed changes with explainable rules, and exports reports from a Streamlit dashboard. | [Offline demo and setup](https://github.com/Germanskii/f1-telemetry-dss#what-you-can-do) |
+| [F1 Telemetry Decision Support](https://github.com/Germanskii/f1-telemetry-dss) | My bachelor's thesis project. It validates lap telemetry, flags unusual speed changes with explainable rules, and exports reports from a Streamlit dashboard. | [Offline demo and setup](https://github.com/Germanskii/f1-telemetry-dss#quick-start) |
 | [First Offer](https://github.com/Germanskii/first-offer) | A job-search tracker with catalog validation, SQLite migrations, per-account state, and revision checks. The public demo uses fictional data. | [Run the local demo](https://github.com/Germanskii/first-offer#run-the-local-demonstration) |
 | [Conrad Balluff Parser](https://github.com/Germanskii/conrad-balluff-parser) | A Python product-data workflow with SQLite checkpoints and CSV validation. The repo includes offline tests and fictional sample records. | [Sample CSV](https://github.com/Germanskii/conrad-balluff-parser/blob/main/examples/products.synthetic.csv) |
 | [Credit Card Fraud Detection](https://github.com/Germanskii/credit-card-fraud-detection) | An academic benchmark comparing Random Forest and CatBoost, with model and threshold selection on validation data and a separate test set. | [Evaluation results](https://github.com/Germanskii/credit-card-fraud-detection#validation-and-results) |
